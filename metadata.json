@@ -1,0 +1,7 @@
+{
+  "name": "Copy of QR & MAC Scanner",
+  "description": "An application to read QR codes and MAC addresses from an uploaded image or by using the device's camera. It uses local processing for QR codes and Gemini for MAC address detection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
